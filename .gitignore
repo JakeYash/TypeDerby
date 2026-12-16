@@ -1,0 +1,10 @@
+# build output and local database
+build/
+*.db
+!db/passages.db
+*.pem
+.DS_Store
+
+# local-only audio, not for redistribution
+sounds/win.mp3
+sounds/finish.mp3
