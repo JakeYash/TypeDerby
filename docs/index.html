@@ -128,7 +128,6 @@
   .demo h2.pix svg { height: 42px; margin: 0 auto; max-width: 100%; filter: drop-shadow(4px 4px 0 var(--blue)); }
   .demo figure { max-width: 900px; margin: 0 auto; text-align: left; }
   .view iframe { width: 100%; height: 100%; border: 0; display: block; background: #000; }
-  .drive-link { margin: 20px 0 0; }
   .demo .view::after { display: none; } /* no scanlines over the video */
 </style>
 </head>
@@ -286,9 +285,6 @@ document.querySelectorAll('figure[data-gif]').forEach(function (fig) {
   if (!match) return;  // no link yet: keep the placeholder
   frame.src = 'https://drive.google.com/file/d/' + match[1] + '/preview';
   frame.closest('figure').classList.add('has-img');
-  var line = document.querySelector('.drive-link');
-  line.querySelector('a').href = frame.dataset.drive;
-  line.hidden = false;
 })();
 </script>
 </body>
