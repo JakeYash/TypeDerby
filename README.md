@@ -2,7 +2,7 @@
 
 A terminal typing race with spectating and parimutuel betting, using virtual credits only.
 
-**[Take the tour](https://jakeyash.github.io/typing-casino/)**
+**[Take the tour](https://jakeyash.github.io/TypeDerby/)**
 
 ## Run it
 
